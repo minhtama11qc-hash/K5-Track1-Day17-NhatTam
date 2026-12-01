@@ -141,7 +141,7 @@ Các thay đổi được kỳ vọng:
 
 ## 4. Practice Reflection
 
-### Họ tên thành viên 1 · MSV1
+### Phạm Minh Tâm · 2A202604097
 
 1. Câu hỏi nào đã giúp user kể một tình huống cụ thể? …
 2. Chỗ nào mình cần làm tốt hơn ở lần phỏng vấn thật? …
