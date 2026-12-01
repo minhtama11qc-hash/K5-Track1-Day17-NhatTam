@@ -217,9 +217,25 @@ Tình huống bắt đầu: làm xong bài, sắp tới hạn nộp
 
 ### Phạm Minh Tâm · 2A202604097
 
-1. Câu hỏi nào đã giúp user kể một tình huống cụ thể? …
-2. Chỗ nào mình cần làm tốt hơn ở lần phỏng vấn thật? …
-3. Sau khi phỏng vấn, nhóm đã sửa Conversation Guide ở đâu và vì sao? …
+1. **Câu hỏi nào đã giúp user kể một tình huống cụ thể?**
+   - Câu "Lần gần nhất bạn nộp bài… là bao giờ?" kéo được cả hai user về một bài có thật: PV1 kể bài báo cáo môn Phân tích dữ liệu tuần trước, PV2 kể bài tuần 4 khoá Product.
+   - Câu hỏi hạn nộp lúc nào, làm xong lúc nào cho ra fact cụ thể: PV1 còn gần 3 tiếng trước hạn, PV2 nộp lúc 23h50 khi hạn là 23h59.
+   - Câu "Lúc nộp bạn đã biết thiếu gì chưa?" là câu giá trị nhất. Hai user trả lời ngược nhau (PV1: "đọc rubric 3–4 lần vẫn không hiểu thiếu gì", PV2: "rubric rõ là phải có hai cuộc phỏng vấn mà mình chỉ có một"), và chính câu này tách được giả thuyết A với B.
+   - Câu "Kết quả bài đó ra sao?" lấy được hậu quả thật: PV1 được khoảng 1/3 điểm phần insight và 10 ngày sau mới có điểm, PV2 bị trừ đúng phần còn thiếu.
+
+2. **Chỗ nào mình cần làm tốt hơn ở lần phỏng vấn thật?**
+   - **Xin phép ghi âm rõ ràng** và bật ghi âm trước khi hỏi. Trong cả hai bản ghi mình chỉ hỏi "có thể hỏi một số câu hỏi không".
+   - **Bỏ câu hỏi dẫn dắt.** Câu "nộp bài **chưa chắc** đúng yêu cầu" và câu "đã làm gì **để kiểm tra**" mặc định sẵn câu trả lời. Ở PV2, user phản ứng hơi phòng thủ ("mình chỉ cần nộp bài thôi chứ kiểm tra gì nữa?").
+   - **Mỗi lượt chỉ hỏi một câu.** Mình gộp "bài là gì, hạn lúc nào, làm lúc nào" vào một lượt, và có lúc chen ngang khi user đang kể.
+   - **Đào sâu khi user nhắc tới workaround.** PV1 có nói "mình dùng AI" nhưng mình không hỏi tiếp, nên mất evidence về workaround gần nhất với solution.
+   - **Anchor câu chung chung.** PV1 nói "hầu như bài nào cũng vậy" mà mình không hỏi lại một bài cụ thể. PV2 thì mình kết thúc quá sớm (khoảng 1 phút 17 giây), chưa hỏi lần trước đó có giống vậy không.
+
+3. **Sau khi phỏng vấn, nhóm đã sửa Conversation Guide ở đâu và vì sao?**
+   - Chi tiết từng chỗ sửa nằm ở mục 3.8. Các ý chính:
+     - Đổi câu hỏi 1 và 3 sang cách hỏi trung tính, để không dẫn dắt về phía giả thuyết A (rút ra từ PV2).
+     - Đưa câu hỏi về thời gian làm bài lên trước, và bắt buộc hỏi "lúc nộp đã biết thiếu gì chưa", vì đây là cặp câu tách A và B rõ nhất (rút ra từ PV1 và PV2).
+     - Thêm câu hỏi về cách viết của tiêu chí, vì tiêu chí định tính ("có chiều sâu") gây khó, còn tiêu chí định lượng ("hai cuộc phỏng vấn") thì không.
+     - Thêm probe đào sâu về việc dùng AI hoặc hỏi bạn bè, và câu xin phép ghi âm rõ ràng ở phần mở đầu.
 
 ### Chu Văn Nhật · 2A202603848
 
