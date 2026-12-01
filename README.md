@@ -253,7 +253,11 @@ Ba lượt phỏng vấn vẫn chưa đủ để kết luận là validated.
 
 1. Câu hỏi nào đã giúp user kể một tình huống cụ thể? Câu 2 ("Trước khi bấm nộp bài bạn có tự kiểm tra lại không?") — giúp bạn ấy kể rõ các bước đã làm trước khi nộp bài.
 2. Chỗ nào mình cần làm tốt hơn ở lần phỏng vấn thật? Mình chưa hỏi đào sâu thêm khi bạn ấy chia sẻ và cách hỏi còn chưa được lưu loát.
-3. Sau khi phỏng vấn, nhóm đã sửa Conversation Guide ở đâu và vì sao? …
+3. Sau khi phỏng vấn, nhóm đã sửa Conversation Guide ở đâu và vì sao? Từ buổi của mình (P1), nhóm sửa 4 chỗ (chi tiết ở mục 3.8):
+   - **Tiêu chí tuyển (3.2):** bắt buộc người được phỏng vấn phải đã có điểm hoặc nhận xét. Bạn mình phỏng vấn mới nộp bài hôm qua nên phần hậu quả chỉ trả lời chung chung ("thường 3–4 ngày mới có nhận xét").
+   - **Probe về AI (3.5):** thêm câu "AI đã nói gì, sau đó bạn còn lo điều gì?". Bạn ấy đã nhờ AI rà bài mà "vẫn hơi lấn cấn", nhưng mình chưa hỏi tiếp vì sao.
+   - **Probe bank (3.6):** thêm câu hỏi tách "lo về nội dung" khỏi "lo về thao tác nộp". Bạn ấy nói phiền nhất là thao tác trên GitHub, đây là pain mới nằm ngoài giả thuyết.
+   - **Phản xạ Dig (3.7):** thêm ví dụ "giá mà có bài mẫu", để lần sau hỏi tiếp bài mẫu giúp được gì thay vì chỉ ghi nhận như một mong muốn.
 
 ---
 
