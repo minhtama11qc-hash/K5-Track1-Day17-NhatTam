@@ -194,8 +194,8 @@ Tình huống bắt đầu: làm xong bài, sắp tới hạn nộp
 
 ### Chu Văn Nhật · 2A202603848
 
-1. Câu hỏi nào đã giúp user kể một tình huống cụ thể? …
-2. Chỗ nào mình cần làm tốt hơn ở lần phỏng vấn thật? …
+1. Câu hỏi nào đã giúp user kể một tình huống cụ thể? Câu 2 ("Trước khi bấm nộp bài bạn có tự kiểm tra lại không?") — giúp bạn ấy kể rõ các bước đã làm trước khi nộp bài.
+2. Chỗ nào mình cần làm tốt hơn ở lần phỏng vấn thật? Mình chưa hỏi đào sâu thêm khi bạn ấy chia sẻ và cách hỏi còn chưa được lưu loát.
 3. Sau khi phỏng vấn, nhóm đã sửa Conversation Guide ở đâu và vì sao? …
 
 ---
@@ -204,6 +204,6 @@ Tình huống bắt đầu: làm xong bài, sắp tới hạn nộp
 
 | Ai dùng | Công cụ AI | AI đã giúp gì | Điểm sai / hời hợt | Nhóm đã tự sửa thế nào |
 |---|---|---|---|---|
-|  |  |  |  |  |
+| Chu Văn Nhật | Antigravity | Giải thích đề bài Lab 17 dễ hiểu, rút gọn và rà soát câu hỏi phỏng vấn theo The Mom Test, sắp xếp ghi chép phỏng vấn theo đúng bảng Facts/Diễn giải từ băng ghi âm thật | Gợi ý ban đầu có câu hỏi giả định ("Nếu có thêm thời gian...") và bộ câu hỏi dài hơn thời lượng 10–15 phút | Bỏ câu giả định, lọc còn 5 câu cốt lõi, tự đi phỏng vấn và tự nghe lại ghi âm để viết Reflection |
 
 (Không dùng AI để tạo hoặc làm sạch evidence; lời user phải tách khỏi diễn giải của nhóm.)
