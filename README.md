@@ -266,5 +266,6 @@ Ba lượt phỏng vấn vẫn chưa đủ để kết luận là validated.
 | Ai dùng | Công cụ AI | AI đã giúp gì | Điểm sai / hời hợt | Nhóm đã tự sửa thế nào |
 |---|---|---|---|---|
 | Chu Văn Nhật | Antigravity | Giải thích đề bài Lab 17 dễ hiểu, rút gọn và rà soát câu hỏi phỏng vấn theo The Mom Test, sắp xếp ghi chép phỏng vấn theo đúng bảng Facts/Diễn giải từ băng ghi âm thật | Gợi ý ban đầu có câu hỏi giả định ("Nếu có thêm thời gian...") và bộ câu hỏi dài hơn thời lượng 10–15 phút | Bỏ câu giả định, lọc còn 5 câu cốt lõi, tự đi phỏng vấn và tự nghe lại ghi âm để viết Reflection |
+| Phạm Minh Tâm | Claude Code, Whisper | Chuyển ghi âm PV1, PV2 sang chữ; viết nháp Conversation Guide, ghi chép phỏng vấn và Reflection; tổng hợp chỗ sửa guide ở mục 3.8 | Whisper nhận sai nhiều từ ("rubik", "lột bài"); bản nháp Reflection là AI viết, chưa phải cảm nhận thật | Nghe lại ghi âm để đối chiếu transcript, chỉ giữ lời user có trong ghi âm; tự đọc và sửa Reflection theo lời của mình |
 
 (Không dùng AI để tạo hoặc làm sạch evidence; lời user phải tách khỏi diễn giải của nhóm.)
