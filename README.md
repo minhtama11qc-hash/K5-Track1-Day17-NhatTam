@@ -128,7 +128,7 @@ Tình huống bắt đầu: làm xong bài, sắp tới hạn nộp
 
 ## 3. Conversation Guide (phiên bản cuối, đã sửa sau phỏng vấn)
 
-> Bản này đã sửa sau hai lượt phỏng vấn PV1 và PV2 (ghi chép trong [interview/](interview/)). Các chỗ sửa được liệt kê ở mục 3.8.
+> Bản này đã sửa sau ba lượt phỏng vấn: PV1, PV2 (Tâm) và P1 (Nhật). Ghi chép nằm trong [interview/](interview/). Các chỗ sửa được liệt kê ở mục 3.8.
 
 ### 3.1 Big 3: ba điều quan trọng nhất cần học
 
@@ -144,9 +144,9 @@ Tình huống bắt đầu: làm xong bài, sắp tới hạn nộp
 - Đang là học viên (đại học hoặc khoá học online/offline) có làm bài tập được chấm theo rubric hoặc tiêu chí do giảng viên đưa ra.
 - Đã nộp ít nhất một bài như vậy trong **khoảng 1 tháng gần đây**, để còn nhớ chi tiết.
 - Có ít nhất một lần nộp bài mà không chắc mình đã làm đúng yêu cầu của đề.
+- **Đã nhận điểm hoặc nhận xét** của bài đó, để kể được hậu quả thật. Nếu bài gần nhất chưa có điểm thì hỏi về bài gần nhất **đã có** điểm.
 
 **Ưu tiên:**
-- Đã nhận điểm hoặc nhận xét của bài đó (để kể được hậu quả).
 - Đa dạng: ít nhất một người hay làm sát hạn và một người thường làm sớm, để phân biệt A và B.
 
 **Loại:**
@@ -174,7 +174,7 @@ Tình huống bắt đầu: làm xong bài, sắp tới hạn nộp
 |---|---|---|
 | 1 | Tình huống có thật và lặp lại không | "Lúc bấm nộp bài đó, bạn thấy bài mình thế nào so với yêu cầu của đề?" → "Trước bài đó, lần gần nhất bạn cũng nộp trong trạng thái như vậy là khi nào? Đó là bài gì?" (Nếu user nói "bài nào cũng vậy" thì anchor ngay vào một bài cụ thể.) |
 | 2 | Nguyên nhân A hay B (**bắt buộc hỏi cả hai vế**) | "Bạn bắt đầu làm và làm xong bài đó lúc nào, so với hạn nộp?" → "Ngay lúc nộp, bạn có biết bài mình còn thiếu hoặc chưa ổn ở chỗ nào không?" → Nếu biết: "Điều gì khiến bạn vẫn nộp như vậy?" · Nếu không: "Bạn phát hiện ra lúc nào, bằng cách nào?" → "Tiêu chí nào trong rubric làm bạn phân vân? Nó được viết thế nào?" |
-| 3 | Workaround và hậu quả | "Từ lúc làm xong tới lúc bấm nộp, bạn đã làm gì với bài?" → "Việc đó mất bao lâu, có giúp được không?" (Nếu user có nhắc tới AI, ChatGPT hay bạn bè thì hỏi tiếp: "Bạn hỏi cụ thể thế nào? Câu trả lời ra sao? Bạn có sửa theo không?") → "Sau khi có điểm hoặc nhận xét, chuyện gì xảy ra với bài đó? Sau đó bạn làm gì khác đi?" |
+| 3 | Workaround và hậu quả | "Từ lúc làm xong tới lúc bấm nộp, bạn đã làm gì với bài?" → "Việc đó mất bao lâu, có giúp được không?" (Nếu user có nhắc tới AI, ChatGPT hay bạn bè thì hỏi tiếp: "Bạn hỏi cụ thể thế nào? Câu trả lời ra sao? Bạn có sửa theo không? Sau đó bạn còn lo điều gì?") → "Sau khi có điểm hoặc nhận xét, chuyện gì xảy ra với bài đó? Sau đó bạn làm gì khác đi?" (Nếu bài chưa có điểm thì chuyển sang bài gần nhất đã có điểm, không để user trả lời theo kiểu "thường thì…".) |
 
 ### 3.6 Probe bank (chỉ dùng khi cần đào sâu)
 
@@ -188,6 +188,7 @@ Tình huống bắt đầu: làm xong bài, sắp tới hạn nộp
 - "Trong đề hoặc rubric, cụ thể câu/tiêu chí nào làm bạn phân vân?"
 - "Bạn có còn giữ đề, rubric hoặc nhận xét của TA không? Mình xem cùng được không?"
 - "Lúc đó bạn cảm thấy thế nào?"
+- "Lúc bấm nộp, điều làm bạn lo nhất là nội dung bài hay thao tác nộp?" (tách pain về nội dung khỏi pain về công cụ nộp bài)
 
 ### 3.7 Ba phản xạ khi data bắt đầu lệch
 
@@ -195,7 +196,7 @@ Tình huống bắt đầu: làm xong bài, sắp tới hạn nộp
 |---|---|---|
 | Lời khen ("ý tưởng hay đó", "có AI chấm trước thì tiện quá") | Deflect | Cảm ơn ngắn rồi quay lại việc họ đang làm hiện tại: "Cảm ơn bạn! Còn ở bài gần nhất, trước khi nộp bạn đã kiểm tra bằng cách nào?" |
 | Câu chung chung hoặc lời hứa tương lai ("mình hay bị vậy", "có thì chắc chắn mình dùng") | Anchor | "Lần gần nhất chuyện đó xảy ra là khi nào? Kể mình nghe bài đó nhé." |
-| Ý tưởng hoặc feature request ("giá mà có ai chấm thử trước") | Dig | "Điều đó giúp bạn làm được gì? Hiện tại bạn xử lý ra sao? Lần gần nhất bạn cần nó là khi nào?" |
+| Ý tưởng hoặc feature request ("giá mà có ai chấm thử trước", "giá mà có bài mẫu") | Dig | "Điều đó giúp bạn làm được gì? Hiện tại bạn xử lý ra sao? Lần gần nhất bạn cần nó là khi nào?" |
 
 ### 3.8 Thay đổi so với bản trước phỏng vấn
 
@@ -205,11 +206,22 @@ Tình huống bắt đầu: làm xong bài, sắp tới hạn nộp
 | 3.5 · câu hỏi 2 | Hỏi "đã biết thiếu gì chưa" trước, hỏi thời gian làm bài sau, không bắt buộc | Hỏi thời gian bắt đầu và làm xong **trước**, sau đó bắt buộc hỏi "lúc nộp đã biết thiếu gì chưa", và phân nhánh theo câu trả lời | **PV1 và PV2:** hai câu này là cặp câu tách được A và B rõ nhất. PV1 còn khoảng 3 tiếng nhưng không biết sửa chỗ nào (A). PV2 còn 9 phút và biết rõ chỗ thiếu (B). |
 | 3.5 · câu hỏi 2 | Không hỏi về cách viết của tiêu chí | Thêm: "Tiêu chí nào làm bạn phân vân? Nó được viết thế nào?" | **PV1 so với PV2:** tiêu chí định tính ("insight có chiều sâu") gây khó, tiêu chí định lượng ("hai cuộc phỏng vấn") thì không. Cần kiểm tra xem pain A có phụ thuộc vào loại tiêu chí không. |
 | 3.5 · câu hỏi 3 | "Bạn đã làm gì **để kiểm tra**…" | "Từ lúc làm xong tới lúc bấm nộp, bạn đã làm gì với bài?" | **PV2:** câu cũ mặc định là user có kiểm tra, nên user trả lời phòng thủ ("mình chỉ cần nộp bài thôi chứ kiểm tra gì nữa?"). |
-| 3.5 · câu hỏi 3 | Không có probe riêng về AI hay bạn bè | Thêm probe: hỏi cụ thể thế nào, câu trả lời ra sao, có sửa theo không | **PV1:** user nhắc tới việc dùng AI nhưng interviewer không đào tiếp, nên mất evidence về một workaround gần nhất với solution. |
+| 3.5 · câu hỏi 3 | Không có probe riêng về AI hay bạn bè | Thêm probe: hỏi cụ thể thế nào, câu trả lời ra sao, có sửa theo không | **PV1:** user nhắc tới việc dùng AI nhưng interviewer không đào tiếp, nên mất evidence về một workaround gần nhất với solution. **P1:** user đã nhờ AI rà một lượt nhưng "vẫn hơi lấn cấn". Cần hỏi rõ AI đã nói gì và vì sao vẫn chưa yên tâm, vì đây là evidence trực tiếp về việc solution AI có đủ không. |
 | 3.5 · câu hỏi 1 | "Lần gần nhất trước đó…" | Thêm "Đó là bài gì?" và nhắc anchor khi user trả lời chung chung | **PV1:** user trả lời "hầu như bài nào cũng vậy", là câu chung chung chưa được anchor vào một bài cụ thể. **PV2:** buổi kết thúc mà chưa hỏi lần trước đó. |
-| 3.3 · câu mở đầu | Xin phép ghi âm nằm trong câu mở đầu | Bật ghi âm **trước**, rồi hỏi rõ "Bạn đồng ý cho mình ghi âm chứ?" | **PV1 và PV2:** trong bản ghi chỉ có câu "mình có thể hỏi bạn một số câu hỏi", chưa có lời đồng ý ghi âm. |
+| 3.3 · câu mở đầu | Xin phép ghi âm nằm trong câu mở đầu | Bật ghi âm **trước**, rồi hỏi rõ "Bạn đồng ý cho mình ghi âm chứ?" | **PV1 và PV2:** trong bản ghi chỉ có câu "mình có thể hỏi bạn một số câu hỏi", chưa có lời đồng ý ghi âm. **P1:** Nhật xin phép trước khi ghi âm, nhóm dùng cách này làm mẫu. |
+| 3.2 · tiêu chí tuyển | "Đã nhận điểm hoặc nhận xét" chỉ là ưu tiên | Chuyển thành **bắt buộc**. Nếu bài gần nhất chưa có điểm thì hỏi bài gần nhất đã có điểm | **P1:** user vừa nộp bài hôm qua nên chưa có kết quả, phần hậu quả chỉ trả lời chung ("thường 3–4 ngày mới có nhận xét"), không có evidence cụ thể. |
+| 3.6 · probe bank | Không có câu nào tách pain về nội dung khỏi pain về thao tác nộp | Thêm: "Lúc bấm nộp, điều làm bạn lo nhất là nội dung bài hay thao tác nộp?" | **P1:** user non-tech, nói "phiền nhất thì chắc là thao tác kỹ thuật trên GitHub". Đây là pain mới nằm ngoài giả thuyết, cần tách riêng để không lẫn với pain A. |
+| 3.7 · phản xạ Dig | Ví dụ chỉ có "giá mà có ai chấm thử trước" | Thêm ví dụ "giá mà có bài mẫu" | **P1:** "giá mà có một bài mẫu cơ bản… để tự soi lại". **PV1:** về sau đã xin bài mẫu khoá trước. Cần dig xem bài mẫu giúp được việc gì, thay vì ghi nhận như một feature request. |
 
-**Kết quả sơ bộ (vẫn là hypothesis):** PV1 ủng hộ giả thuyết A, PV2 ủng hộ giả thuyết B. Hai lượt phỏng vấn chưa đủ để chọn giữa A và B. Hướng nhóm cần kiểm tra tiếp: pain A có thể chỉ xuất hiện với **tiêu chí định tính, mơ hồ**, và khi user **còn thời gian** để sửa.
+**Kết quả sơ bộ (vẫn là hypothesis):**
+- **PV1 và P1 ủng hộ giả thuyết A:** cả hai còn thời gian nhưng không biết sửa chỗ nào. Ở PV1 là tiêu chí "insight có chiều sâu", ở P1 là "vài đoạn hơi chung chung".
+- **PV2 ủng hộ giả thuyết B:** user biết rõ bài thiếu gì, cái thiếu là thời gian.
+- **Tín hiệu đáng chú ý:** cả PV1 và P1 đều đã dùng AI để kiểm tra bài mà vẫn chưa yên tâm, và cả hai đều tìm tới **bài mẫu** (hướng #3 trong Solution Parking Lot, không dùng AI).
+- **Hướng cần kiểm tra tiếp:**
+  - Pain A có thể chỉ xuất hiện với tiêu chí định tính, mơ hồ, và khi user còn thời gian để sửa.
+  - Vì sao phản hồi từ AI chưa đủ để user yên tâm.
+
+Ba lượt phỏng vấn vẫn chưa đủ để kết luận là validated.
 
 ---
 
