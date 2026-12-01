@@ -1,4 +1,4 @@
-# K5-Track1-Day17-TÊN NHÓM
+# K5-Track1-Day17-NhatTam
 
 Lab ngày 17 · Product Discovery: tìm và xác nhận pain point.
 Danh sách thành viên: xem [TEAM.md](TEAM.md).
