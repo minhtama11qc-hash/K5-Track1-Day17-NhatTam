@@ -3,4 +3,4 @@
 | Họ tên | Mã học viên |
 |---|---|
 | Phạm Minh Tâm | 2A202604097 |
-| Họ tên thành viên 2 | MSV2 |
+| Chu Văn Nhật | 2A202603848 |
