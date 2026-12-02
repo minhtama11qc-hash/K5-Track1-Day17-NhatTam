@@ -225,7 +225,60 @@ Ba lượt phỏng vấn vẫn chưa đủ để kết luận là validated.
 
 ---
 
-## 4. Practice Reflection
+## 4. Insight Summary (kết quả Chặng 4)
+
+> Phần này là diễn giải của nhóm, dựa trên ghi chép trong [interview/](interview/). Mọi kết luận vẫn là **hypothesis**.
+
+### 4.1 Evidence được dùng
+
+| Lượt | Tình huống | Giới hạn |
+|---|---|---|
+| PV1 (Tâm) | Báo cáo môn Phân tích dữ liệu, đã có điểm. Người phỏng vấn xác nhận là phỏng vấn thật | Khoảng 2 phút; chưa hỏi sâu về AI; "bài nào cũng vậy" chưa gắn với bài cụ thể |
+| PV2 (Tâm) | Bài tuần 4 khoá Product, đã có điểm. Người phỏng vấn xác nhận là phỏng vấn thật | Khoảng 1 phút 17 giây; chưa hỏi lần trước đó; có câu hỏi dẫn dắt |
+| P1 (Nhật) | Bài phân tích sản phẩm nộp trên GitHub hôm trước | Chưa có điểm nên chưa có hậu quả cụ thể; chưa hỏi thời gian còn lại trước hạn |
+
+### 4.2 Điều nghe được (facts)
+
+| Chủ đề | PV1 | PV2 | P1 |
+|---|---|---|---|
+| Thời gian | Xong khoảng 21h, hạn 23h59 | Bắt đầu 21h, nộp 23h50, hạn 23h59 | Chưa biết |
+| Biết bài thiếu gì? | "Đọc rubric 3–4 lần vẫn không hiểu thiếu gì" | "Rubric rõ là phải có hai cuộc phỏng vấn nhưng mà mình chỉ có một thôi" | Thấy vài đoạn "hơi chung chung" nhưng "không biết sửa gì cho tốt hơn" |
+| Tiêu chí liên quan | "Insight có chiều sâu" | Hai cuộc phỏng vấn | Chưa biết |
+| Đã làm gì trước khi nộp | Đọc lại rubric, nhắn nhóm chat hoặc dùng AI | Không kiểm tra, nộp bản thiếu | Dò đề, Preview, kiểm tra repo Public, nhờ AI rà mà "vẫn hơi lấn cấn" |
+| Hậu quả | Khoảng 1/3 điểm phần insight, biết sau 10 ngày, "hơi bực" | Bị trừ đúng phần thiếu, "không bất ngờ lắm" | Chưa có điểm |
+| Điều khác | Về sau xin xem bài mẫu khoá trước | "Nộp thiếu hơn là nộp muộn bị không điểm" | "Phiền nhất thì chắc là thao tác kỹ thuật trên GitHub"; "giá mà có một bài mẫu cơ bản" |
+
+### 4.3 Insight (diễn giải của nhóm)
+
+| # | Insight | Dựa trên | Cách giải thích khác | Độ mạnh |
+|---|---|---|---|---|
+| 1 | Có ít nhất hai tình huống khác nhau: không biết thế nào là đạt, và biết thiếu gì nhưng không kịp. Phản hồi lúc nộp chỉ có thể giúp tình huống đầu, nếu còn thời gian sửa | PV1, P1 so với PV2 | P1 cũng có thể thiếu thời gian, vì chưa hỏi | Vừa phải |
+| 2 | Khó khăn có thể gắn với tiêu chí định tính hơn là định lượng | PV1 ("có chiều sâu") so với PV2 ("hai cuộc phỏng vấn") | Khác biệt do thời gian hoặc do người | Yếu: mỗi loại 1 người |
+| 3 | Học viên có thể cần một chuẩn cụ thể để tự đối chiếu | PV1 đã xin bài mẫu; P1 mong có bài mẫu | P1 mới là mong muốn, chưa phải hành vi | Vừa phải |
+| 4 | Nhờ AI rà chưa chắc đã đủ để yên tâm | P1 nhờ AI rà mà vẫn lấn cấn | Cách hỏi chưa cụ thể, hoặc lo về thao tác. PV1 có nhắc AI nhưng chưa hỏi kết quả | Yếu: 1 người |
+| 5 | Thao tác nộp là nguồn lo riêng, nằm ngoài giả thuyết | P1 | Chỉ gặp ở người non-tech hoặc lớp dùng GitHub | Yếu: 1 người |
+
+### 4.4 Tác động tới Problem Hypothesis
+
+| Điều phải đúng (mục 2.7) | Trạng thái | Còn thiếu |
+|---|---|---|
+| Thường xuyên nộp bài khi không chắc đúng yêu cầu | Có một lần cụ thể ở PV1 và P1; PV2 thì không | Một lần cụ thể thứ hai của cùng một người |
+| Nguyên nhân là không tự đánh giá được, không phải thiếu thời gian | PV1 ủng hộ A; PV2 ủng hộ B; P1 nghiêng về A | Thời gian còn lại của P1; thêm người làm sớm và làm sát hạn |
+| Có hậu quả thật và đã cố kiểm tra | PV1 có cả hai; P1 có workaround, chưa có hậu quả; PV2 có hậu quả nhưng không kiểm tra | Bài đã có điểm ở nhiều người hơn |
+| Đề và rubric thiếu cụ thể | PV1 ủng hộ; PV2 ngược lại | Xem trực tiếp đề, rubric và nhận xét |
+
+**Problem Hypothesis sửa lại để kiểm tra tiếp:** Khi làm xong một bài có tiêu chí định tính và vẫn còn thời gian trước hạn, học viên không biết thế nào là đạt hoặc phải sửa gì, nên đã kiểm tra nhiều cách mà vẫn nộp khi chưa yên tâm, có trường hợp mất điểm và chỉ biết khi đã quá muộn để sửa.
+
+### 4.5 Quyết định và bước tiếp theo
+
+- **Quyết định:** thu hẹp giả thuyết A như trên và giữ B là giả thuyết cạnh tranh. Chưa kết luận validated và chưa chọn solution.
+- **Với solution directive:** phản hồi đúng lúc bấm nộp khó giúp được trường hợp như PV2; P1 đã dùng AI mà vẫn lấn cấn. Bài mẫu (hướng #3 trong Solution Parking Lot) đáng kiểm tra tiếp.
+- **Phỏng vấn tiếp:** người đã nhận điểm, gồm cả người làm sớm và người làm sát hạn, dùng guide ở mục 3. Hỏi rõ AI đã trả lời gì và bài mẫu giúp được việc gì.
+- **Giả thuyết cần sửa hoặc bác bỏ nếu:** phần lớn biết rõ cách sửa nhưng thiếu thời gian; tiêu chí định lượng cũng gây khó tương tự; không ai khác kể được hậu quả cụ thể; hoặc nỗi lo chủ yếu là thao tác nộp.
+
+---
+
+## 5. Practice Reflection
 
 ### Phạm Minh Tâm · 2A202604097
 
@@ -261,7 +314,7 @@ Ba lượt phỏng vấn vẫn chưa đủ để kết luận là validated.
 
 ---
 
-## 5. AI Support Log
+## 6. AI Support Log
 
 | Ai dùng | Công cụ AI | AI đã giúp gì | Điểm sai / hời hợt | Nhóm đã tự sửa thế nào |
 |---|---|---|---|---|
